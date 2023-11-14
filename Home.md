@@ -1,17 +1,16 @@
-
-# We ♥ Web Notes
+### We ♥ Web Notes
 
 Een plek voor het bijhouden van aantekeningen van de We ♥ Web presentaties en workshops. 
 
-## Context
+### Context
 
 Deze leertaak hoort bij semester 1 - The Static Web. 
 
-## Doel van deze opdracht
+### Doel van deze opdracht
 
 Leren op de hoogte te blijven van internationale ontwikkelingen die van belang zijn voor een frontender.
 
-## Werkwijze
+### Werkwijze
 
 Het frontend vakgebied verandert voortdurend. 
 Een goede frontender blijft op de hoogte van internationale ontwikkelingen en trends op het gebied van technologie, digitaal- en interactie ontwerp. 
@@ -19,9 +18,9 @@ Hierom worden Bij FDND elke sprint gastsprekers uitgenodigd tijdens de We ♥ We
 
 Houd in de Wiki je aantekeningen bij van de We Love Web presentaties. 
 
-## Criteria
+### Criteria
 
-Deze leertaak hoort bij het gedragscriterium van _Lerend Vermogen_:
+Deze leertaak hoort bij het gedragscriterium van Lerend Vermogen:
 
 Semester 1
 - Benoemt behandelde internationale ontwikkelingen in het vakgebied.
