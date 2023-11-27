@@ -2,6 +2,7 @@
 # [Minisymposium](https://github.com/KaanKalmi/we-love-web-notes/wiki/Minisymposium)
 # [We <3 Web met Tim Borst](https://github.com/KaanKalmi/we-love-web-notes/wiki/Tim-Borst)
 # [We <3 We  met Ischa](https://github.com/KaanKalmi/we-love-web-notes/wiki/Ischa)
+# [We <3 Web met Yolijn](https://github.com/KaanKalmi/we-love-web-notes/wiki/Yolijn)
 # [FreeCodeCamp](https://github.com/KaanKalmi/we-love-web-notes/wiki/Freecodecamp)
 # [Udemy](https://github.com/KaanKalmi/we-love-web-notes/wiki/Udemy)
 # [CSS-Tricks](https://github.com/KaanKalmi/we-love-web-notes/wiki/CSS‐Tricks)
