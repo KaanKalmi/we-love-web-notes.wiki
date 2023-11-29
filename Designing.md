@@ -1,0 +1,1 @@
+[Z-format layout](https://uxplanet.org/z-shaped-pattern-for-reading-web-content-ce1135f92f1c)
