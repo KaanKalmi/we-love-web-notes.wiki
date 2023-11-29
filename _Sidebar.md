@@ -7,3 +7,4 @@
 # [Udemy](https://github.com/KaanKalmi/we-love-web-notes/wiki/Udemy)
 # [CSS-Tricks](https://github.com/KaanKalmi/we-love-web-notes/wiki/CSS‐Tricks)
 # [Youtube](https://github.com/KaanKalmi/we-love-web-notes/wiki/Youtube)
+# [Opdracht ](https://github.com/KaanKalmi/we-love-web-notes/wiki/Opdracht-van-Krijn)
