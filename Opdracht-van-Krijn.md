@@ -46,3 +46,5 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
  Van Gita kan ik ook best veel leren vooral wat betreft CSS, haar [CSS Structuur](https://github.com/gitazeinstra/the-client-website/blob/main/styles/styles.css) is namelijk best netjes, ook vind ik het lijp dat ze [clip path](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L125-L139) tot ze een extent heeft gebruikt! Ik moet dit ook eens proberen, het is namelijk echt tijd om uit mijn comfort zone te gaan!
 
 ### **Wat ik niet zie terugkomen bij anderen dat ik zelf wel doe:**
+
+Ik zie niet echt iets verschillend tussen mij en anderen, naast dat ik tijdens groepsopdrachten takenverdelingen maak, issues toewijs etc. Ook heb ik door dat ik veel en ook echt veel meer commits heb per repository dan meeste mensen, ik vind het namelijk fijn om per small change of te committen voor de zekerheid. 
