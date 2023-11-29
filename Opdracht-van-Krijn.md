@@ -24,7 +24,7 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
 
 ### **De drie gekozen leerlingen zijn:**
 
-* Leerling
+* **Lemuel**
 
 * Leerling
 
@@ -32,8 +32,9 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
 
 ### **Wat ik heb geleerd van:**
 
-* Leerling
+* **Lemuel**
 
+ Ik zie dat Lemuel gebruik maakt van datums telkens als hij iets noteert, bijvoorbeeld [Hier](https://github.com/lemuelmgsn/the-client-website/wiki/Bouwen) Ik zou dit misschien ook kunnen gebruiken zodat ik beter documenteer (krijg dit vaak als feedback op checkpoints)
 * Leerling
 
 * Leerling
