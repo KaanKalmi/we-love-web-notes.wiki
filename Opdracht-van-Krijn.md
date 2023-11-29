@@ -26,7 +26,7 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
 
 * **Lemuel**
 
-* Leerling
+* **Christopher**
 
 * Leerling
 
@@ -35,8 +35,10 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
 * **Lemuel**
 
  Ik zie dat Lemuel gebruik maakt van datums telkens als hij iets noteert, bijvoorbeeld [Hier](https://github.com/lemuelmgsn/the-client-website/wiki/Bouwen) Ik zou dit misschien ook kunnen gebruiken zodat ik beter documenteer (krijg dit vaak als feedback op checkpoints)
-* Leerling
 
+* **Christopher**
+
+ Van Christopher kan ik leren om niet bang te zijn om dingen uit te proberen in css kijk bijvoorbeeld naar: [dit codeblokje](https://github.com/christoph3r3w/look-and-feel-living-styleguide/blob/5f192c85561438eec423cbe722a9b42714aee9e6/styles/style.css#L52-L58)
 * Leerling
 
 ### **Wat ik niet zie terugkomen bij anderen dat ik zelf wel doe:**
