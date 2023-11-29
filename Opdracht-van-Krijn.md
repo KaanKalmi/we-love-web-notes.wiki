@@ -28,7 +28,7 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
 
 * **Christopher**
 
-* Leerling
+* **Gita**
 
 ### **Wat ik heb geleerd van:**
 
@@ -41,10 +41,8 @@ Kies drie willekeurige studenten uit Squad 1E, die niet aan jouw tafel zitten, e
  Van Christopher kan ik leren om niet bang te zijn om dingen uit te proberen in css kijk bijvoorbeeld naar: [dit codeblokje](https://github.com/christoph3r3w/look-and-feel-living-styleguide/blob/5f192c85561438eec423cbe722a9b42714aee9e6/styles/style.css#L52-L58).
  Ik merk zelf dat ik vaak blijf in mijn eigen comfort zone. Dus het is tijd voor uitdaging!
 
-* Leerling
+* **Gita**
+
+ Van Gita kan ik ook best veel leren vooral wat betreft CSS, haar [CSS Structuur](https://github.com/gitazeinstra/the-client-website/blob/main/styles/styles.css) is namelijk best netjes, ook vind ik het lijp dat ze [clip path](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L125-L139) tot ze een extent heeft gebruikt! Ik moet dit ook eens proberen, het is namelijk echt tijd om uit mijn comfort zone te gaan!
 
 ### **Wat ik niet zie terugkomen bij anderen dat ik zelf wel doe:**
-
-* punt 1
-
-* etc
