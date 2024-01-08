@@ -1,3 +1,19 @@
-# We <3 web met Yolijn
+## Wat ik heb meegenomen van de We <3 Web sessie met Yolijn:
 
-Het ging over design systems en over hoe ze begint met een design maken etc etc
+### Wat is een design system?
+  * componenten bibliotheek, met herbruikbare componenten.
+  * richtlijnen
+  * gedeelde inzichten uit gebruikers onderzoek
+
+### Estafette model:
+
+Help wanted > Community > Candidate > Hall of Fame
+
+### Class benaming:
+
+Gebruik maken van tokens bijvoorbeeld:
+
+`feedback.invalid.red` heeft object - validity - color
+
+`color.red.500` heeft object - color - weight
+
