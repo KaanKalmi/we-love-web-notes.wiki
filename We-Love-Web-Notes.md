@@ -1,4 +1,4 @@
-## We <3 Web met Tim borst
+## Wat ik heb meegenomen van de We<3Web sessie met Tim borst
 
 [Tim Borst Linkedin](https://www.linkedin.com/in/tim-borst/?originalSubdomain=nl)
 
@@ -7,7 +7,7 @@ Tim Borst heeft het gehad over zijn ervaring in het vakgebied, waarbij hij heeft
 hoe hij een agency heeft gestart en later mee was gestopt. Ook heeft hij een aantal van zijn projecten laten zien.
 
 
-## Wat ik heb meegenomen van de We <3 Web sessie met Yolijn:
+## Wat ik heb meegenomen van de We<3Web sessie met Yolijn:
 
 ### Wat is een design system?
 * componenten bibliotheek, met herbruikbare componenten.
