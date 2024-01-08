@@ -1,3 +1,8 @@
+## Minisymposium
+in de bijeenkomst bij HvA (BPH Gebouw) waren er sprekers die hun persoonlijke ervaringen deelden over het belang van toegankelijkheid. De focus lag op hoe kleine veranderingen in de samenleving een grote impact kunnen hebben op het leven van mensen met verschillende vormen van beperkingen. Twee van de sprekers vielen op; een was doof en de ander was lichamelijk beperkt.
+
+Deze bijeenkomst benadrukte het belang van bewustwording en het nemen van maatregelen om de toegankelijkheid te verbeteren, zodat mensen met beperkingen een onafhankelijk leven kunnen leiden. begrijpen hoe kleine veranderingen in de samenleving een groot verschil kunnen maken voor degenen die met toegankelijkheidsproblemen te maken hebben
+***
 ## Wat ik heb meegenomen van de We <3 Web sessie met Tim borst
 
 Tim Borst heeft het gehad over zijn ervaring in het vakgebied, waarbij hij heeft vertelt over hoe hij begon met freelancen met een paar vrienden, hoe hij een agency heeft gestart en later mee was gestopt. 
