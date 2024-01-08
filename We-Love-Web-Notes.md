@@ -1,3 +1,9 @@
+# Fast navigation
+* [Minisymposium ](https://github.com/KaanKalmi/we-love-web-notes/wiki/We-Love-Web-Notes#minisymposium)
+* [Tim Borst](https://github.com/KaanKalmi/we-love-web-notes/wiki/We-Love-Web-Notes#wat-ik-heb-meegenomen-van-de-we-3-web-sessie-met-tim-borst)
+* [Yolijn](https://github.com/KaanKalmi/we-love-web-notes/wiki/We-Love-Web-Notes#wat-ik-heb-meegenomen-van-de-we-3-web-sessie-met-yolijn)
+* [Julia Miocene](https://github.com/KaanKalmi/we-love-web-notes/wiki/We-Love-Web-Notes#wat-ik-heb-meegenomen-van-de-we-3-web-sessie-met-julia-miocene)
+
 ## Minisymposium
 in de bijeenkomst bij HvA (BPH Gebouw) waren er sprekers die hun persoonlijke ervaringen deelden over het belang van toegankelijkheid. De focus lag op hoe kleine veranderingen in de samenleving een grote impact kunnen hebben op het leven van mensen met verschillende vormen van beperkingen. Twee van de sprekers vielen op; een was doof en de ander was lichamelijk beperkt.
 
