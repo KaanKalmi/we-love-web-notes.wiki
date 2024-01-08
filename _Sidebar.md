@@ -1,7 +1,6 @@
 # [Introductie](https://github.com/KaanKalmi/we-love-web-notes/wiki)
 # [Minisymposium](https://github.com/KaanKalmi/we-love-web-notes/wiki/Minisymposium)
 # [We <3 Web](https://github.com/KaanKalmi/we-love-web-notes/wiki/We-Love-Web-Notes)
-# [We <3 We  met Ischa](https://github.com/KaanKalmi/we-love-web-notes/wiki/Ischa)
 # [FreeCodeCamp](https://github.com/KaanKalmi/we-love-web-notes/wiki/Freecodecamp)
 # [Udemy](https://github.com/KaanKalmi/we-love-web-notes/wiki/Udemy)
 # [CSS-Tricks](https://github.com/KaanKalmi/we-love-web-notes/wiki/CSS‐Tricks)
