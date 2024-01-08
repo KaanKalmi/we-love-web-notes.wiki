@@ -7,17 +7,19 @@ Tim Borst heeft het gehad over zijn ervaring in het vakgebied, waarbij hij heeft
 hoe hij een agency heeft gestart en later mee was gestopt. Ook heeft hij een aantal van zijn projecten laten zien.
 
 
-Wat ik heb meegenomen van de We <3 Web sessie met Yolijn:
-Wat is een design system?
-componenten bibliotheek, met herbruikbare componenten.
-richtlijnen
-gedeelde inzichten uit gebruikers onderzoek
-Estafette model:
+## Wat ik heb meegenomen van de We <3 Web sessie met Yolijn:
+
+### Wat is een design system?
+* componenten bibliotheek, met herbruikbare componenten.
+* richtlijnen
+* gedeelde inzichten uit gebruikers onderzoek
+
+### Estafette model:
 Help wanted > Community > Candidate > Hall of Fame
 
-Class benaming:
+### Class benaming:
 Gebruik maken van tokens bijvoorbeeld:
 
-feedback.invalid.red heeft object - validity - color
+`feedback.invalid.red` heeft object - validity - color
 
-color.red.500 heeft object - color - weight
+`color.red.500` heeft object - color - weight
