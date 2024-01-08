@@ -1,7 +1,5 @@
 # [Introductie](https://github.com/KaanKalmi/we-love-web-notes/wiki)
 # [We <3 Web notes](https://github.com/KaanKalmi/we-love-web-notes/wiki/We-Love-Web-Notes)
-# [FreeCodeCamp](https://github.com/KaanKalmi/we-love-web-notes/wiki/Freecodecamp)
+# [Artikels](https://github.com/KaanKalmi/we-love-web-notes/wiki/Artikels)
 # [Udemy](https://github.com/KaanKalmi/we-love-web-notes/wiki/Udemy)
-# [CSS-Tricks](https://github.com/KaanKalmi/we-love-web-notes/wiki/CSS‐Tricks)
-# [Youtube](https://github.com/KaanKalmi/we-love-web-notes/wiki/Youtube)
 # [Opdracht ](https://github.com/KaanKalmi/we-love-web-notes/wiki/Opdracht-van-Krijn)
