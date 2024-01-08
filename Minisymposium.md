@@ -1,3 +1,0 @@
-in de bijeenkomst bij HvA (BPH Gebouw) waren er sprekers die hun persoonlijke ervaringen deelden over het belang van toegankelijkheid. De focus lag op hoe kleine veranderingen in de samenleving een grote impact kunnen hebben op het leven van mensen met verschillende vormen van beperkingen. Twee van de sprekers vielen op; een was doof en de ander was lichamelijk beperkt.
-
-Deze bijeenkomst benadrukte het belang van bewustwording en het nemen van maatregelen om de toegankelijkheid te verbeteren, zodat mensen met beperkingen een onafhankelijk leven kunnen leiden. begrijpen hoe kleine veranderingen in de samenleving een groot verschil kunnen maken voor degenen die met toegankelijkheidsproblemen te maken hebben
