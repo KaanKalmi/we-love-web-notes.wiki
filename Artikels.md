@@ -18,7 +18,7 @@
 ***
 ## Overig
 * [Atomic Design van BradFrost](https://atomicdesign.bradfrost.com/table-of-contents/)
-
+* > Ik zit ook heel veel op MDN maar dat ga ik niet hiero zetten omdat het onnodig is
 ***
 ## Youtube kanalen die ik volg:
 * [Fireship](https://www.youtube.com/@Fireship)
