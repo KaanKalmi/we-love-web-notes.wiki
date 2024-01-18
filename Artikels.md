@@ -18,6 +18,7 @@
 ***
 ## Overig
 * [Atomic Design van BradFrost](https://atomicdesign.bradfrost.com/table-of-contents/)
+* [CSS Units Flowchart](https://whatunit.com)
 * > Ik zit ook heel veel op MDN maar dat ga ik niet hiero zetten omdat het onnodig is
 ***
 ## Youtube kanalen die ik volg:
@@ -27,7 +28,6 @@
 * [Web Dev Simplified](https://www.youtube.com/@WebDevSimplified)
 * [Fluxacademy Web Design 101 free cursus](https://www.youtube.com/playlist?list=PLXC_gcsKLD6n7p6tHPBxsKjN5hA_quaPI)
 * [Kevin Powell](https://www.youtube.com/@KevinPowell)
-* [CSS Units Flowchart](https://whatunit.com)
 ***
 ## Udemy
 ![image](https://github.com/KaanKalmi/we-love-web-notes/assets/144000125/ea31c043-bd9c-4e43-8666-9fb1fcb1591f)
