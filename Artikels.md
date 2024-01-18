@@ -6,17 +6,18 @@
 
 ## FreeCodeCamp
 * [Mediaqueries](https://www.freecodecamp.org/news/css-media-queries-breakpoints-media-types-standard-resolutions-and-more/)
+* [JS DOM Manipulation Guide](https://www.freecodecamp.org/news/dom-manipulation-in-javascript/)
+* [JS Dom Manipulation cheat sheet](https://dev.to/codewithtee/javascript-dom-manipulation-cheatsheet-2d18)
+* [JS DOM Manipulation Handbook](https://www.freecodecamp.org/news/the-javascript-dom-manipulation-handbook/)
 ***
 ## CSS-Tricks
 * [CSS Custom Properties](https://css-tricks.com/a-complete-guide-to-custom-properties/)
-
-![blip](https://github.com/KaanKalmi/we-love-web-notes/assets/144000125/7f4dc6fe-9b8d-4afa-bf3d-eee018b99634)
-
 * [CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
-
-[Bijpassende repository](https://github.com/KaanKalmi/layout-in-css)
-
 * [CSS Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+***
+## Overig
+* [Atomic Design van BradFrost](https://atomicdesign.bradfrost.com/table-of-contents/)
+
 ***
 ## Youtube kanalen die ik volg:
 * [Fireship](https://www.youtube.com/@Fireship)
