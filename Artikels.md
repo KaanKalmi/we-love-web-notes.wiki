@@ -1,6 +1,7 @@
 # Fast navigation
 * [FreeCodeCamp](https://github.com/KaanKalmi/we-love-web-notes/wiki/Artikels#freecodecamp)
 * [CSS-Tricks](https://github.com/KaanKalmi/we-love-web-notes/wiki/Artikels#css-tricks)
+* [Overig](https://github.com/KaanKalmi/we-love-web-notes/wiki/Artikels#overig)
 * [Youtube Channels](https://github.com/KaanKalmi/we-love-web-notes/wiki/Artikels#youtube-kanalen-die-ik-volg)
 * [Udemy](https://github.com/KaanKalmi/we-love-web-notes/wiki/Artikels#udemy)
 
