@@ -40,3 +40,16 @@ Gebruik maken van tokens bijvoorbeeld:
 * Have fun designing to prevent burnout
 * Push boundaries
 
+## Wat ik heb meegenomen van de We <3 Web sessie met Fenna de Wilde:
+Fenna de Wilde is een creative content developer en ze is nu al 4.5 jaar werkzaam in de wereld van front end & design.
+
+In het bedrijfsleven weten vrij weinig mensen af van toegankelijkheid. Dit moet eigenlijk wel zo zijn. Als een website niet voor iedereen toegankelijk is, dan heb je er niks aan. Een website gaat vooral over bruikbaarheid en gaat om de gebruiker.
+
+Toegankelijkheidsrichtlijnen. 
+* Focus state voor keyboard gebruikers 
+* Aria attributes
+* Aria controls
+* De carrousels moeten een role=“group” hebben.
+* Vermijd het gebruik van li elementen voor je slides. 
+
+Er zijn dus veel verschillende toegankelijkheidsprincipes in code waar rekening mee gehouden moet worden. Dit kan uiteindelijk, wanneer dit goed uitgevoerd is, gecontroleerd worden aan de hand van toegankelijkheidstesten en als er nog iets mist kan dit in een iteratie nog aangepast worden.
