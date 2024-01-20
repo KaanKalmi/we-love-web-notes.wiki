@@ -8,7 +8,7 @@
 ## FreeCodeCamp
 * [Mediaqueries](https://www.freecodecamp.org/news/css-media-queries-breakpoints-media-types-standard-resolutions-and-more/)
 * [JS DOM Manipulation Guide](https://www.freecodecamp.org/news/dom-manipulation-in-javascript/)
-* [JS Dom Manipulation cheat sheet](https://dev.to/codewithtee/javascript-dom-manipulation-cheatsheet-2d18)
+* [JS DOM Manipulation cheat sheet](https://dev.to/codewithtee/javascript-dom-manipulation-cheatsheet-2d18)
 * [JS DOM Manipulation Handbook](https://www.freecodecamp.org/news/the-javascript-dom-manipulation-handbook/)
 ***
 ## CSS-Tricks
