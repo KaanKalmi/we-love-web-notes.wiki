@@ -15,6 +15,9 @@
 * [CSS Custom Properties](https://css-tricks.com/a-complete-guide-to-custom-properties/)
 * [CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [CSS Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [CSS Slanted Containers](https://css-tricks.com/css-slanted-containers/)
+* [CSS SVG Properties](https://css-tricks.com/svg-properties-and-css/)
+* [CSS Handy System for Animations](https://css-tricks.com/a-handy-little-system-for-animated-entrances-in-css/)
 ***
 ## Overig
 * [Atomic Design van BradFrost](https://atomicdesign.bradfrost.com/table-of-contents/)
